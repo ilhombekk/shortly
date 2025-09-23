@@ -4,8 +4,6 @@ html {
     scroll-behavior: smooth;
 }
 
-@media (max-width: 768px)
-
 *,
 *::before,
 *::after {
@@ -15,16 +13,6 @@ html {
     outline: 2px dotted #de2e54;
     outline-offset: 2px;
     border-radius: 2px;
-}
-
-@media (max-width: 600px) {
-body {
-font-size: 14px;
-}
-.header, .footer, .main {
-padding: 10px;
-}
-  /* boshqa kichik ekranlar uchun moslashuvlar */
 }
 
 
@@ -61,129 +49,120 @@ img {
 }
 
 .site-header {
-    padding-top: 24px;
-    padding-bottom: 24px;
-    background-color: aqua;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    background-color: #fff;
+    font-weight: bold;
+    line-height: normal;
 }
 .site-header-container {
     display: flex;
-    justify-content: space-between;
     align-items: center;
 }
 .site-header-logo {
-    display: flex;
-    margin-left: -200px;
-    align-items: center;
-    text-decoration: none;
-    color: #222 ;
-    font-size: 24px;
-    font-weight: 600;
+    margin-right: 45px;
 }
-
-.site-header-logo:hover {
-    color: chocolate;
+.logo {
+    display: inline-block;
 }
-.site-header-logo-img {
-    margin-right: 16px;
-    border-radius: 50%;
+.logo:hover {
+    opacity: 0.8;
 }
-.site-header-logo-text {
+.logo:active {
+    opacity: 0.6;
+}
+.logo-img {
+    display: block;
+    width: 120px;
+    height: 33px;
+    object-fit: contain;
+}
+.site-header-sitenav {
+    margin-right: auto;
 }
 .sitenav {
 }
 .sitenav-list {
     display: flex;
-    align-items: center;
     padding: 0;
     margin: 0;
     list-style: none;
 }
-.sitenav-item {
-    margin-right: 32px;
+
+.sitenav-item:not(:last-child) {
+    margin-right: 30px;
 }
 .sitenav-link {
     display: block;
-    color: #222;
     text-decoration: none;
+    color: #9E9AA8;
 }
 .sitenav-link:hover {
-    color: chocolate;
+    color: #222;
 }
-.main-link {
+.site-header-auth {
+    display: flex;
+    align-items: center;
+    margin-left: 45px;
+}
+.site-header-login-link {
+    color: #9E9AA8;
+    text-decoration: none;
+    margin-right: 20px;
+}
+.site-header-login-link:hover {
+    color: #222;
+}
+.button {
     display: inline-block;
-    padding: 10px 22px;
-    border: 2px solid transparent;
-    border-radius: 8px;
-    font-size: 15px;
-    letter-spacing: 2px;
-    background-color: #de2e54;
+    background-color: transparent;
+    padding: 14px 40px 12px;
+    border-radius: 28px;
+    background-color: #2BD0D0;
     color: #fff;
     text-decoration: none;
-    text-transform: uppercase;
+    text-align: center;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
 }
-
-.main-link:hover {
-    border-color: #de2e54;
-    background-color: #fff;
-    color: #de2e54;
+.button:hover {
+    color: #222;
+    
 }
-
-/* site-footer  */
-
-.site-footer {
-padding-top: 24px;
-padding-bottom: 24px;
-background-color: #222;
-color: #fff;
-}
-.site-footer-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.site-footer-logo {
+.button-small {
     color: #fff;
+    text-decoration: none;
+    padding: 8px 24px;
+}
+.button-small:hover {
+    color: #222;
 }
 
-.sitenav-footer .sitenav-link {
-    color: #fff;
-}
-
-.sitenav-footer .sitenav-link:hover {
-    color: #de2e54;
-}
+/* main-content */
 
 .hero {
-    background-color: greenyellow;
-    color: #fff;
+    padding-top: 92px;
+    padding-bottom: 222px;
+    background-image: url("../img/shortly.svg.svg");
+    background-repeat: no-repeat;
+    background-position: left calc(50% + 476px) top 30px;
 }
-.hero-container {
-    display: flex;
+.hero-inner {
+    max-width: 565px;
 }
-.hero-content {
-    width: 500px;
-    padding-top: 120px;
-    padding-bottom: 120px;
-}
-.hero-heading {
+.hero-title {
     margin-top: 0;
-    margin-bottom: 16px;
-    font-size: 36px;
-    line-height: 1.2;
+    margin-bottom: 5px;
+    font-size: 80px;
+    line-height: 90px;
+    letter-spacing: -2px;
+    color: #34313D;
 }
 .hero-text {
-    width: 440px;
     margin-top: 0;
-    margin-bottom: 36px;
-
-}
-.main-link-solid {
-    background-color: chocolate;
-    color: #fff;
-}
-.hero-img {
-    justify-content: space-between;
-    border-radius: 30px;
-    
+    margin-bottom: 40px;
+    font-size: 22px;
+    line-height: 36px;
+    color: #9E9AA8;
 }
